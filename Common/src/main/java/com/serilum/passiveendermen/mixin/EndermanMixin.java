@@ -10,7 +10,7 @@ import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
 @Mixin(value = Enderman.class, priority = 1001)
-public class EnderManMixin {
+public class EndermanMixin {
 	@Inject(method = "teleport(DDD)Z", at = @At(value = "HEAD"), cancellable = true)
 	private void teleport(double p_32544_, double p_32545_, double p_32546_, CallbackInfoReturnable<Boolean> cir) {
 		if (ConfigHandler.preventEndermenFromTeleporting) {
