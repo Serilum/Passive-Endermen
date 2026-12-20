@@ -4,7 +4,10 @@
   "package": "com.serilum.passiveendermen.mixin",
   "compatibilityLevel": "JAVA_21",
   "mixins": [
-    "EnderManMixin"
+    "EndermanLeaveBlockGoalMixin",
+    "EnderManMixin",
+    "EndermanTakeBlockGoalMixin",
+    "LivingEntityMixin"
   ],
   "client": [
   ],
