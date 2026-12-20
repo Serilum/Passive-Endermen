@@ -19,10 +19,10 @@ public class ConfigHandler extends DuskConfig {
 			"If enabled, prevents the endermen from teleporting."
 		));
 		configMetaData.put("preventEndermenFromGriefing", Arrays.asList(
-			"If enabled, prevents from picking up and placing blocks."
+			"If enabled, prevents the endermen from picking up and placing blocks."
 		));
 		configMetaData.put("preventEndermenFromAttackingFirst", Arrays.asList(
-			"If enabled, stops the endermen from attacking."
+			"If enabled, endermen only attack players who hurt them first."
 		));
 
 		DuskConfig.init(Reference.NAME, Reference.MOD_ID, ConfigHandler.class);
